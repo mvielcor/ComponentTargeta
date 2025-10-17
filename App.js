@@ -7,7 +7,7 @@
  * @flow strict-local
  */
 
-import React, {Component} from 'react';
+import React from 'react';
 import {
   SafeAreaView,
   StyleSheet,
@@ -20,10 +20,10 @@ import {
 
 import {Header, Button, ThemeProvider} from 'react-native-elements';
 import {Targeta} from './components/targeta/Targeta';
-class App extends Component {
-  render() {
+
+ const App = () => {
     return (
-      <>
+      <View>
         <View style={styles.contenedor}>
           <Header
             leftComponent={{icon: 'home', color: '#fff'}}
@@ -43,22 +43,22 @@ class App extends Component {
               fontSize: 16,
             }}
             onPress={() => Linking.openURL('https://reactnative.dev/docs/linking')}>
-            Categorias
+            Categories
           </Text>
           <ScrollView>
             <View>
-              <Text style={styles.titulo}>Directo</Text>
+              <Text style={styles.titulo}>Directe</Text>
               <Targeta eLocal="Valencia CF" eVisitant="R.C.D.Espanyol" rLocal="3" rVisitant="1"></Targeta>
             </View>
             <View>
-              <Text style={styles.titulo2}>Eventos Destacados</Text>
+              <Text style={styles.titulo2}>Events Destacats</Text>
               <Targeta eLocal="Villareal CF" eVisitant="Llevant UE" rLocal="1" rVisitant="3"></Targeta>
             </View>
           </ScrollView>
         </View>
-      </>
+      </View>
     );
-  }
+
 }
 
 const styles = StyleSheet.create({

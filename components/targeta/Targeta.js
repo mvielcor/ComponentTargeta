@@ -2,8 +2,7 @@ import React, {Component} from 'react';
 import {StyleSheet, ScrollView, View, Text} from 'react-native';
 import {Header, Button} from 'react-native-elements';
 
-export class Targeta extends Component {
-  render() {
+export default Targeta = ()=>{
     return (
       <>
         <View style={{padding: 10}}>
@@ -34,7 +33,7 @@ export class Targeta extends Component {
         </View>
       </>
     );
-  }
+  
 }
 const styles = StyleSheet.create({
   directo: {
